@@ -12,6 +12,8 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el **IES L
 
 - 🖥️ &nbsp;Me manejo con cualquier sistema.
 - 🎯 &nbsp;Abierto a cualquier tipo de proyecto.
+- 💼 &nbsp;Disponible para **prácticas (FCT)** y **primer empleo** como desarrollador.
+- 🗣️ &nbsp;Inglés **B2**.
 
 ## 🚀 Proyectos destacados
 
@@ -21,8 +23,8 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el **IES L
 | 🌐 **[portfolio-2026](https://github.com/Guigarmon3/portfolio-2026)**<br/><sub>`React` `TypeScript` `Three.js`</sub> | Portfolio personal con animaciones cuidadas y editor de contenido integrado. **[Ver ↗](https://guigarmon3.online)** |
 | 🛍️ **[stashly](https://github.com/Guigarmon3/stashly)**<br/><sub>`Vue` `Vite` `Cloudflare D1`</sub> | Wishlist editorial para guardar productos, organizarlos y seguir su precio. **[Demo ↗](https://stashly.guigarmon3.workers.dev/)** |
 | 🚗 **[garage-cloud](https://github.com/Guigarmon3/garage-cloud)**<br/><sub>`TypeScript` `Workers` `KV`</sub> | Garaje personal de anuncios de coches sobre Cloudflare Workers. **[Ver ↗](https://guigarmon3.online/coches/)** |
-| 📈 **[meridiano](https://github.com/Guigarmon3/meridiano)**<br/><sub>`Python`</sub> | Laboratorio de inversión gratuito: 120 activos, fichas, screener y cartera simulada. |
-| 🕰️ **[octant-watch](https://github.com/Guigarmon3/octant-watch)**<br/><sub>`Three.js` `JavaScript`</sub> | Exhibición 3D de un reloj procedural en three.js. |
+| 📈 **[meridiano](https://github.com/Guigarmon3/meridiano)**<br/><sub>`Python`</sub> | Laboratorio de inversión gratuito: 120 activos, fichas, screener y cartera simulada. **[Ver ↗](https://guigarmon3.online/investing/)** |
+| 🕰️ **[octant-watch](https://github.com/Guigarmon3/octant-watch)**<br/><sub>`Three.js` `JavaScript`</sub> | Exhibición 3D de un reloj procedural en three.js. **[Ver ↗](https://guigarmon3.online/octant/)** |
 
 ## 📊 Estadísticas
 
