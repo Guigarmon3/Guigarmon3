@@ -25,6 +25,7 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el **IES L
 | 🚗 **[garage-cloud](https://github.com/Guigarmon3/garage-cloud)**<br/><sub>`TypeScript` `Workers` `KV`</sub> | Garaje personal de anuncios de coches sobre Cloudflare Workers. **[Ver ↗](https://guigarmon3.online/coches/)** |
 | 📈 **[meridiano](https://github.com/Guigarmon3/meridiano)**<br/><sub>`Python`</sub> | Laboratorio de inversión gratuito: 120 activos, fichas, screener y cartera simulada. **[Ver ↗](https://guigarmon3.online/investing/)** · 🤖 **100 % IA** |
 | 🕰️ **[octant-watch](https://github.com/Guigarmon3/octant-watch)**<br/><sub>`Three.js` `JavaScript`</sub> | Exhibición 3D de un reloj procedural en three.js. **[Ver ↗](https://guigarmon3.online/octant/)** · 🤖 **100 % IA** |
+| 🖐️ **[mano](https://github.com/Guigarmon3/mano)**<br/><sub>`MediaPipe` `Node.js` `WebSocket`</sub> | Controla Windows con gestos de la mano: OBS, música, Discord y bloqueo del PC, todo en local y sin cuentas. |
 
 ## 📊 Estadísticas
 
