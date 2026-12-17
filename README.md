@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Guillermo García — Desarrollador multiplataforma" width="100%" />
+<img src="assets/header.svg?v=2" alt="Guillermo García — Desarrollador multiplataforma" width="100%" />
 
 </div>
 
