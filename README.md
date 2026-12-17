@@ -8,21 +8,19 @@
 
 ## 👤 Sobre mí
 
-Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el **IES La Vereda** (València). Me gusta llevar las ideas hasta el final: juegos, aplicaciones web y herramientas que uso a diario, cuidadas hasta el último detalle.
+Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el **IES La Vereda** (València).
 
-- 🔭 &nbsp;Ahora mismo, puliendo **[cripta](https://github.com/Guigarmon3/cripta)**: un roguelite de mazmorra en Rust con pixel art procedural.
-- 🌱 &nbsp;Profundizando en **Rust**, gráficos 2D y diseño de interfaces.
-- 🐧 &nbsp;Cómodo en **Linux** y en la terminal.
-- 🎯 &nbsp;Abierto a cualquier tipo de proyecto: interfaces cuidadas y motion con intención.
+- 🖥️ &nbsp;Me manejo con cualquier sistema.
+- 🎯 &nbsp;Abierto a cualquier tipo de proyecto.
 
 ## 🚀 Proyectos destacados
 
 | Proyecto | Qué es |
 | :--- | :--- |
 | 🕹️ **[cripta](https://github.com/Guigarmon3/cripta)**<br/><sub>`Rust` `macroquad`</sub> | Roguelite de mazmorra profunda en Rust: pixel art procedural, siete clases y progresión permanente. **[Release ↗](https://github.com/Guigarmon3/cripta/releases/latest)** |
-| 🌐 **[portfolio-2026](https://github.com/Guigarmon3/portfolio-2026)**<br/><sub>`React` `TypeScript` `Three.js`</sub> | Portfolio personal con animaciones cuidadas y editor de contenido integrado. **[Web ↗](https://guigarmon3.online)** |
+| 🌐 **[portfolio-2026](https://github.com/Guigarmon3/portfolio-2026)**<br/><sub>`React` `TypeScript` `Three.js`</sub> | Portfolio personal con animaciones cuidadas y editor de contenido integrado. **[Ver ↗](https://guigarmon3.online)** |
 | 🛍️ **[stashly](https://github.com/Guigarmon3/stashly)**<br/><sub>`Vue` `Vite` `Cloudflare D1`</sub> | Wishlist editorial para guardar productos, organizarlos y seguir su precio. **[Demo ↗](https://stashly.guigarmon3.workers.dev/)** |
-| 🚗 **[garage-cloud](https://github.com/Guigarmon3/garage-cloud)**<br/><sub>`TypeScript` `Workers` `KV`</sub> | Garaje personal de anuncios de coches sobre Cloudflare Workers. **[Web ↗](https://guigarmon3.online/coches/)** |
+| 🚗 **[garage-cloud](https://github.com/Guigarmon3/garage-cloud)**<br/><sub>`TypeScript` `Workers` `KV`</sub> | Garaje personal de anuncios de coches sobre Cloudflare Workers. **[Ver ↗](https://guigarmon3.online/coches/)** |
 | 📈 **[meridiano](https://github.com/Guigarmon3/meridiano)**<br/><sub>`Python`</sub> | Laboratorio de inversión gratuito: 120 activos, fichas, screener y cartera simulada. |
 | 🕰️ **[octant-watch](https://github.com/Guigarmon3/octant-watch)**<br/><sub>`Three.js` `JavaScript`</sub> | Exhibición 3D de un reloj procedural en three.js. |
 
@@ -61,7 +59,7 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el **IES L
 
 <br/>
 
-<p><em>«Abierto a cualquier tipo de proyecto: interfaces cuidadas y motion con intención.»</em></p>
+<p><em>«Abierto a cualquier tipo de proyecto.»</em></p>
 
 <a href="mailto:guigarmon3@proton.me"><img src="https://img.shields.io/badge/Email-guigarmon3%40proton.me-14212c?style=for-the-badge&logo=protonmail&logoColor=ffc857&labelColor=0a121b" alt="Email: guigarmon3@proton.me" /></a>
 <a href="https://guigarmon3.online"><img src="https://img.shields.io/badge/Web-guigarmon3.online-14212c?style=for-the-badge&logo=googlechrome&logoColor=2fe6c8&labelColor=0a121b" alt="Web: guigarmon3.online" /></a>
