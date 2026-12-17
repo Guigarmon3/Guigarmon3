@@ -65,8 +65,4 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el **IES L
 <a href="https://guigarmon3.online"><img src="https://img.shields.io/badge/Web-guigarmon3.online-14212c?style=for-the-badge&logo=googlechrome&logoColor=2fe6c8&labelColor=0a121b" alt="Web: guigarmon3.online" /></a>
 <a href="https://github.com/Guigarmon3"><img src="https://img.shields.io/badge/GitHub-Guigarmon3-14212c?style=for-the-badge&logo=github&logoColor=e8f0f7&labelColor=0a121b" alt="GitHub: Guigarmon3" /></a>
 
-<br/><br/>
-
-<sub>Hecho con cariño (y unas cuantas ranas) 🐸</sub>
-
 </div>
