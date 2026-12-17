@@ -15,20 +15,6 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el **IES L
 - 🐧 &nbsp;Cómodo en **Linux** y en la terminal.
 - 🎯 &nbsp;Abierto a cualquier tipo de proyecto: interfaces cuidadas y motion con intención.
 
-## 🧰 Stack
-
-**Lenguajes**
-
-![Rust](https://img.shields.io/badge/Rust-14212c?style=for-the-badge&logo=rust&logoColor=ffc857) ![TypeScript](https://img.shields.io/badge/TypeScript-14212c?style=for-the-badge&logo=typescript&logoColor=58a6ff) ![JavaScript](https://img.shields.io/badge/JavaScript-14212c?style=for-the-badge&logo=javascript&logoColor=f7df1e) ![Python](https://img.shields.io/badge/Python-14212c?style=for-the-badge&logo=python&logoColor=ffd43b) ![Java](https://img.shields.io/badge/Java-14212c?style=for-the-badge&logo=java&logoColor=f89820) ![SQL](https://img.shields.io/badge/SQL-14212c?style=for-the-badge&logo=mariadb&logoColor=f2a65a) ![HTML5](https://img.shields.io/badge/HTML5-14212c?style=for-the-badge&logo=html5&logoColor=e34f26) ![CSS3](https://img.shields.io/badge/CSS3-14212c?style=for-the-badge&logo=css3&logoColor=3b9eea)
-
-**Web y cloud**
-
-![React](https://img.shields.io/badge/React-14212c?style=for-the-badge&logo=react&logoColor=61dafb) ![Vue](https://img.shields.io/badge/Vue-14212c?style=for-the-badge&logo=vuedotjs&logoColor=42b883) ![Vite](https://img.shields.io/badge/Vite-14212c?style=for-the-badge&logo=vite&logoColor=a78bfa) ![Node.js](https://img.shields.io/badge/Node.js-14212c?style=for-the-badge&logo=nodedotjs&logoColor=5fa04e) ![Three.js](https://img.shields.io/badge/Three.js-14212c?style=for-the-badge&logo=threedotjs&logoColor=e8f0f7) ![GSAP](https://img.shields.io/badge/GSAP-14212c?style=for-the-badge&logo=greensock&logoColor=88ce02) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-14212c?style=for-the-badge&logo=cloudflareworkers&logoColor=f6821f) ![Cloudflare D1](https://img.shields.io/badge/Cloudflare_D1-14212c?style=for-the-badge&logo=cloudflare&logoColor=f6821f)
-
-**Entorno**
-
-![Git](https://img.shields.io/badge/Git-14212c?style=for-the-badge&logo=git&logoColor=f05032) ![GitHub](https://img.shields.io/badge/GitHub-14212c?style=for-the-badge&logo=github&logoColor=e8f0f7) ![Linux](https://img.shields.io/badge/Linux-14212c?style=for-the-badge&logo=linux&logoColor=fcc624) ![Windows 11](https://img.shields.io/badge/Windows_11-14212c?style=for-the-badge&logo=windows11&logoColor=4cc2ff) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-14212c?style=for-the-badge&logo=intellijidea&logoColor=fe315d) ![VS Code](https://img.shields.io/badge/VS_Code-14212c?style=for-the-badge&logo=visualstudiocode&logoColor=22a7f0) ![Unity](https://img.shields.io/badge/Unity-14212c?style=for-the-badge&logo=unity&logoColor=e8f0f7)
-
 ## 🚀 Proyectos destacados
 
 | Proyecto | Qué es |
